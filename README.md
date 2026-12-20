@@ -7,6 +7,7 @@ This repo documents my learning progress using [LeetCode](https://leetcode.com/)
 - **1.** Two Sum
 - **3884.** First Matching Character From Both Ends
 - **1844.** Replace All Digits with Characters
+- **1961.** Check If String Is a Prefix of Array
 
 ## Medium (Count: 3)
 - **3561.** Resulting String After Adjacent Removals
