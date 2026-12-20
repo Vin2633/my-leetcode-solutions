@@ -3,7 +3,7 @@ This repo documents my learning progress using [LeetCode](https://leetcode.com/)
 
 # Solved Problems
 ---
-## Easy (Count: 3)
+## Easy (Count: 4)
 - **1.** Two Sum
 - **3884.** First Matching Character From Both Ends
 - **1844.** Replace All Digits with Characters
