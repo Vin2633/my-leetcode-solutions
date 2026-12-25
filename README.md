@@ -10,10 +10,11 @@ This repo documents my learning progress using [LeetCode](https://leetcode.com/)
 - **1961.** Check If String Is a Prefix of Array
 - **3545.** Minimum Deletions for At Most K Distinct Characters
 
-## Medium (Count: 4)
+## Medium (Count: 5)
 - **3561.** Resulting String After Adjacent Removals
 - **2295.** Replace Elements in an Array
 - **3732.** Maximum Product of Three Elements After One Replacement
 - **319.** Bulb Switcher
+- **672.** Bulb Switcher II
 
 ## Hard (Count: )
