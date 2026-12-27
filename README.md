@@ -3,7 +3,7 @@ This repo documents my learning progress using [LeetCode](https://leetcode.com/)
 
 # Solved Problems
 ---
-## Easy (Count: 7)
+## Easy (Count: 8)
 - **1.** Two Sum
 - **3884.** First Matching Character From Both Ends
 - **1844.** Replace All Digits with Characters
@@ -11,6 +11,7 @@ This repo documents my learning progress using [LeetCode](https://leetcode.com/)
 - **3545.** Minimum Deletions for At Most K Distinct Characters
 - **3842.** Toggle Light Bulbs
 - **3894.** Traffic Signal Color
+- **2235.** Add Two Integers
 
 ## Medium (Count: 5)
 - **3561.** Resulting String After Adjacent Removals
