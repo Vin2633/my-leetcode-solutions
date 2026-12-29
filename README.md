@@ -13,11 +13,12 @@ This repo documents my learning progress using [LeetCode](https://leetcode.com/)
 - **3894.** Traffic Signal Color
 - **2235.** Add Two Integers
 
-## Medium (Count: 5)
+## Medium (Count: 6)
 - **3561.** Resulting String After Adjacent Removals
 - **2295.** Replace Elements in an Array
 - **3732.** Maximum Product of Three Elements After One Replacement
 - **319.** Bulb Switcher
 - **672.** Bulb Switcher II
+- **3964.** Minimum Lights to Illuminate a Road
 
 ## Hard (Count: )
