@@ -15,12 +15,13 @@ This repo documents my learning progress using [LeetCode](https://leetcode.com/)
 - **2053.** Kth Distinct String in an Array
 - **1791.** Find Center of Star Graph
 
-## Medium (Count: 6)
+## Medium (Count: 7)
 - **3561.** Resulting String After Adjacent Removals
 - **2295.** Replace Elements in an Array
 - **3732.** Maximum Product of Three Elements After One Replacement
 - **319.** Bulb Switcher
 - **672.** Bulb Switcher II
 - **3964.** Minimum Lights to Illuminate a Road
+- **2104.** Sum of Subarray Ranges
 
 ## Hard (Count: )
