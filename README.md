@@ -3,7 +3,7 @@ This repo documents my learning progress using [LeetCode](https://leetcode.com/)
 
 # Solved Problems
 ---
-## Easy (Count: 9)
+## Easy (Count: 10)
 - **1.** Two Sum
 - **3884.** First Matching Character From Both Ends
 - **1844.** Replace All Digits with Characters
@@ -13,6 +13,7 @@ This repo documents my learning progress using [LeetCode](https://leetcode.com/)
 - **3894.** Traffic Signal Color
 - **2235.** Add Two Integers
 - **2053.** Kth Distinct String in an Array
+- **1791.** Find Center of Star Graph
 
 ## Medium (Count: 6)
 - **3561.** Resulting String After Adjacent Removals
